@@ -2,33 +2,48 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Busola Ogunbayo | Full-Stack Engineer & AI Platform Builder',
+  title: 'Busola Ogunbayo | Lead Full-Stack, Mobile & iOS Engineer',
   description:
-    'Portfolio of Busola Ogunbayo — Full-Stack Engineer specializing in React, React Native, Python, and Node.js. Building production-grade mobile apps and AI-powered platforms.',
+    'Portfolio of Busola Ogunbayo — Lead Software Engineer specializing in React Native, Native iOS (SwiftUI), Next.js, Node.js, Python, scalable media/payment platforms, MCP integrations, structured LLM systems, and on-device/local AI.',
   keywords: [
     'Busola Ogunbayo',
+    'Lead Software Engineer',
     'Full-Stack Engineer',
     'React Native Developer',
+    'iOS Developer',
+    'SwiftUI',
+    'Swift',
     'AI Platform Builder',
+    'LLM SDKs',
+    'MCP',
+    'Model Context Protocol',
+    'Structured AI',
+    'Core ML',
+    'Ollama',
+    'Local LLMs',
+    'AI-Native Engineering',
     'Mobile App Developer',
+    'TypeScript',
     'Node.js',
     'Python',
     'React',
     'Next.js',
+    'Turborepo',
+    'Prisma',
   ],
   authors: [{ name: 'Busola Ogunbayo' }],
   openGraph: {
-    title: 'Busola Ogunbayo | Full-Stack Engineer & AI Platform Builder',
+    title: 'Busola Ogunbayo | Lead Full-Stack, Mobile & iOS Engineer',
     description:
-      'Building production-grade mobile apps and AI-powered platforms with React, React Native, Python, and Node.js.',
+      'Building production-grade cross-platform & native iOS apps, full-stack monorepo platforms, structured LLM workflows, MCP integrations, and on-device/local AI.',
     type: 'website',
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Busola Ogunbayo | Full-Stack Engineer & AI Platform Builder',
+    title: 'Busola Ogunbayo | Lead Full-Stack, Mobile & iOS Engineer',
     description:
-      'Building production-grade mobile apps and AI-powered platforms.',
+      'Lead Full-Stack & Mobile Engineer — React Native, SwiftUI, TypeScript, Node.js, Python, LLM SDKs, MCP, Structured AI & Ollama.',
     creator: '@patrickabbey8',
   },
   robots: {
